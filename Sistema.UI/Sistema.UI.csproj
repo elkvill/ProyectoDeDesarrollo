@@ -164,5 +164,8 @@
   <ItemGroup>
     <None Include="Resources\icon_salida_48.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer %281%29.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

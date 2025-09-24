@@ -22,7 +22,7 @@ namespace Sistema.UI.FormularioBase
 
         }
 
-        private void iconCerrar_Click(object sender, EventArgs e)
+        private void btnCerrar_Click(object sender, EventArgs e)
         {
             Close();
         }

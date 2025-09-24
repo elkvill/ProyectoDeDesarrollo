@@ -30,15 +30,15 @@ namespace Sistema.UI.Formularios
                 var altoContenedor = panelContenedor.ClientSize.Height;
 
                 int espacioEntreLasEtiquetas = 10;
-                int altoTotal = lblTitulo.Height + espacioEntreLasEtiquetas + lblEmpresa.Height;
+                //int altoTotal = lblTitulo.Height + espacioEntreLasEtiquetas + lblEmpresa.Height;
 
-                int topInicial = (altoContenedor - altoTotal) / 2;
+                //int topInicial = (altoContenedor - altoTotal) / 2;
 
-                lblTitulo.Top = topInicial;
-                lblTitulo.Left = (anchoContenedor - lblTitulo.Width) / 2;
+                ////lblTitulo.Top = topInicial;
+                ////lblTitulo.Left = (anchoContenedor - lblTitulo.Width) / 2;
 
-                lblEmpresa.Top = lblTitulo.Bottom + espacioEntreLasEtiquetas;
-                lblEmpresa.Left = (anchoContenedor - lblEmpresa.Width) / 2;
+                //lblEmpresa.Top = lblTitulo.Bottom + espacioEntreLasEtiquetas;
+                //lblEmpresa.Left = (anchoContenedor - lblEmpresa.Width) / 2;
             }
             catch (Exception ex)
             {
@@ -121,6 +121,11 @@ namespace Sistema.UI.Formularios
         private void ventasToolStripMenuItem_Click(object sender, EventArgs e)
         {
             AbrirFormulario(new FrmPlantilla(), true);
+        }
+
+        private void editarDatosDeLaEmpresaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
